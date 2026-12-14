@@ -1,0 +1,1 @@
+aceb5819d5549ff760bf232d643c8e1e76d5ce0b7a162f473b336553aa12687b  LocalAIDiffusionStudio-win-x64.zip

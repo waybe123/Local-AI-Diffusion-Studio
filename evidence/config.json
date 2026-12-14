@@ -1,0 +1,1 @@
+{"device": "cuda", "steps": 5000, "minutes": 6, "batch": 64, "width": 16, "inference": 50, "seed": 42, "resume": "1797242599506"}
